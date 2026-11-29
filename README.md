@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 464 · **Forks**: 124 · **Open issues**: 376 · **Contributors**: 57
+- **Stars**: 464 · **Forks**: 127 · **Open issues**: 376 · **Contributors**: 57
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-08-30 | 2 | 0 | 0 | 1 | 1 | 6 |
-| last180d | 2026-06-01 | 4 | 0 | 0 | 6 | 1 | 28 |
-| 360d | 2025-12-03 | 6 | 0 | 0 | 8 | 1 | 42 |
-| last720d | 2024-12-08 | 8 | 1 | 2 | 15 | 3 | 54 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-08-31 | 2 | 0 | 0 | 1 | 1 | 6 |
+| last180d | 2026-06-02 | 4 | 0 | 0 | 6 | 1 | 28 |
+| 360d | 2025-12-04 | 6 | 0 | 0 | 8 | 1 | 42 |
+| last720d | 2024-12-09 | 8 | 1 | 2 | 15 | 3 | 54 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mako lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T05:31:52Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T04:38:47Z._
