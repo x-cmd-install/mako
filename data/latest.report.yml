@@ -7,7 +7,7 @@ about:
   latestVersion: "rel_1_4_3"
   latestRelease: "rel_1_4_3"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T19:13:18Z
+  collectedAt: 2026-12-03T22:51:52Z
 timeline:
   created: 2018-11-26
   lastCommit: 2026-12-01
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-09-22
   lastPrerelease: 
 popularity:
-  star: 464
+  star: 465
   watcher: 10
   fork: 127
   release: 82
@@ -29,7 +29,7 @@ language:
 totalBytes: 651339
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 1
   last60d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 0
@@ -45,7 +45,7 @@ recent:
     openIssue: 1
     commit: 1
   last90d:
-    since: 2026-09-03
+    since: 2026-09-04
     release: 2
     mergedPR: 0
     openPR: 0
@@ -53,7 +53,7 @@ recent:
     openIssue: 1
     commit: 7
   last180d:
-    since: 2026-06-05
+    since: 2026-06-06
     release: 4
     mergedPR: 0
     openPR: 0
@@ -61,7 +61,7 @@ recent:
     openIssue: 1
     commit: 29
   last360d:
-    since: 2025-12-07
+    since: 2025-12-08
     release: 6
     mergedPR: 0
     openPR: 0
@@ -69,7 +69,7 @@ recent:
     openIssue: 1
     commit: 43
   last720d:
-    since: 2024-12-12
+    since: 2024-12-13
     release: 8
     mergedPR: 1
     openPR: 1
@@ -85,7 +85,7 @@ total:
   commit: 1024
 ---
 path: /home/runner/.x-repo/github.com/sqlalchemy/mako
-collectedAt: 2026-12-02T19:13:20Z
+collectedAt: 2026-12-03T22:51:53Z
 loc:
   Python:
     code: 17117
