@@ -26,13 +26,13 @@ x install mako
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.8 / 10**
+总评分: **4.9 / 10**
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
 
@@ -47,7 +47,7 @@ x install mako
 
 ## 流行度
 
-- **Star**: 465 · **Fork**: 133 · **开放 issue**: 376 · **贡献者**: 56
+- **Star**: 465 · **Fork**: 132 · **开放 issue**: 376 · **贡献者**: 56
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install mako
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 1 | 1 |
-| 90d | 2026-09-14 | 2 | 0 | 0 | 1 | 1 | 7 |
-| last180d | 2026-06-16 | 4 | 0 | 0 | 6 | 1 | 29 |
-| 360d | 2025-12-18 | 6 | 0 | 0 | 8 | 1 | 43 |
-| last720d | 2024-12-23 | 8 | 1 | 1 | 15 | 3 | 55 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 1 | 1 |
+| 90d | 2026-09-15 | 2 | 0 | 0 | 1 | 1 | 7 |
+| last180d | 2026-06-17 | 4 | 0 | 0 | 6 | 1 | 29 |
+| 360d | 2025-12-19 | 6 | 0 | 0 | 8 | 1 | 43 |
+| last720d | 2024-12-24 | 8 | 1 | 1 | 15 | 3 | 55 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ mako 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T10:49:44Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T11:35:50Z._
